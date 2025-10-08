@@ -1,5 +1,5 @@
 import axios from 'axios';
-import { OSCConfig } from '../types';
+import type { OSCConfig } from '../../types/index.js';
 
 export class OSCAuthService {
   private config: OSCConfig;
